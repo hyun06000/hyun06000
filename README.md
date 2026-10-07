@@ -7,7 +7,7 @@ MLOps  전문가를 목표로 일하고 공부합니다.
 - [(주)딥히어링](https://deep-hearing.ai/) 제품 프로토 타입 개발 전담, 총괄 (배포 완료)   
 - 📜[부스트캠프](https://boostcamp.connect.or.kr/) 인공지능 실무자 코스 수료
 - [(주)트릿지](https://www.tridge.com/) AI/MLOps 부서 근무
-- [(주)로앤컴퍼니](https://www.lawtalk.is/) AI Engineer 근무 (현재)
+- [(주)로앤컴퍼니](https://www.lawtalk.is/) AI Engineer 근무
 
 💬 연락   
 [![blog](http://img.shields.io/badge/-blog-000000?style=flat-square)](https://davi06000.tistory.com/)
